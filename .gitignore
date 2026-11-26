@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.env*
+data/
+runs/
+bin/
+obj/
+.vs/
+*.csv
+*.jsonl
+*.sqlite*
+*.joblib
+*.pkl
+*.pt
+*.suo
+*.user
